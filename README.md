@@ -12,7 +12,7 @@ This is a minimal Next.js + TypeScript todo app that demonstrates:
 
 ## Deploy
 - Push to GitHub and import the repo into Vercel (https://vercel.com/new). Vercel will build and host automatically.
-- After deployment you'll have a live URL to submit for your assignment.
+
 
 ## Notes
 This scaffold intentionally keeps the backend mocked (no external DB). If you want a real backend:
