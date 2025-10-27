@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <div style={{maxWidth:800,margin:'24px auto',fontFamily:'Inter, Arial'}}>
       <h1>Next.js + TypeScript Todo (assignment)</h1>
-      <p>Features: mock authentication, offline sync via localStorage + service worker, instructions to deploy.</p>
+      <p>Features: mock authentication, offline sync via localStorage + service worker.</p>
       <div style={{marginBottom:12}}>
         {user ? (
           <div>
@@ -82,7 +82,7 @@ export default function Home() {
       </ul>
 
       <footer style={{marginTop:24,fontSize:13,color:'#666'}}>
-        <div>To submit: push this folder to a GitHub repo and deploy the project to Vercel. See README included.</div>
+        <div> </div>
       </footer>
     </div>
   )
